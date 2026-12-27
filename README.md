@@ -16,49 +16,49 @@
 
 | Конструкция | Цена |
 | --- | --- |
-| [Прямая перегородка с раздвижной дверью](https://azimut-glass.ru/catalog/dushevye-peregorodki-iz-stekla/pryamaya-s-razdvizhnoy-dveryu/) | от 16 000 ₽ за м² |
-| [Перегородка для ванны](https://azimut-glass.ru/catalog/dushevye-peregorodki-iz-stekla/na-vannu/) | от 15 000 ₽ за м² |
-| [Прямая перегородка](https://azimut-glass.ru/catalog/dushevye-peregorodki-iz-stekla/pryamaya/) | от 20 000 ₽ за м² |
-| [Угловая с двумя раздвижными дверями](https://azimut-glass.ru/catalog/dushevye-peregorodki-iz-stekla/s-dvumya-razdvizhnymi-dveryami/) | от 23 000 ₽ за м² |
-| [Угловая 90° с распашной дверью](https://azimut-glass.ru/catalog/dushevye-peregorodki-iz-stekla/uglovaya/) | от 25 000 ₽ за м² |
+| [Прямая перегородка с раздвижной дверью](https://azimut-glass.ru/catalog/dushevye-peregorodki-iz-stekla/pryamaya-s-razdvizhnoy-dveryu/) | от 16 000 ₽ за м² |
+| [Перегородка для ванны](https://azimut-glass.ru/catalog/dushevye-peregorodki-iz-stekla/na-vannu/) | от 15 000 ₽ за м² |
+| [Прямая перегородка](https://azimut-glass.ru/catalog/dushevye-peregorodki-iz-stekla/pryamaya/) | от 20 000 ₽ за м² |
+| [Угловая с двумя раздвижными дверями](https://azimut-glass.ru/catalog/dushevye-peregorodki-iz-stekla/s-dvumya-razdvizhnymi-dveryami/) | от 23 000 ₽ за м² |
+| [Угловая 90° с распашной дверью](https://azimut-glass.ru/catalog/dushevye-peregorodki-iz-stekla/uglovaya/) | от 25 000 ₽ за м² |
 
 ### Фартуки для кухни
 
 | Вид | Цена |
 | --- | --- |
-| [Зеркальный](https://azimut-glass.ru/catalog/steklyannye-fartuki/zerkalnyy/) | от 13 900 ₽ за м² |
-| [Из прозрачного стекла](https://azimut-glass.ru/catalog/steklyannye-fartuki/iz-prozrachnogo-stekla/) | от 15 000 ₽ за м² |
-| [Из матового стекла](https://azimut-glass.ru/catalog/steklyannye-fartuki/iz-matovogo-stekla/) | от 20 000 ₽ за м² |
-| [Из крашеного стекла](https://azimut-glass.ru/catalog/steklyannye-fartuki/iz-krashennogo-stekla/) | от 20 000 ₽ за м² |
-| [С фотопечатью](https://azimut-glass.ru/catalog/steklyannye-fartuki/s-fotopechatyu/) | от 25 000 ₽ за м² |
-| [Из состаренного зеркала](https://azimut-glass.ru/catalog/steklyannye-fartuki/iz-sostarennogo-stekla/) | от 25 000 ₽ за м² |
+| [Зеркальный](https://azimut-glass.ru/catalog/steklyannye-fartuki/zerkalnyy/) | от 13 900 ₽ за м² |
+| [Из прозрачного стекла](https://azimut-glass.ru/catalog/steklyannye-fartuki/iz-prozrachnogo-stekla/) | от 15 000 ₽ за м² |
+| [Из матового стекла](https://azimut-glass.ru/catalog/steklyannye-fartuki/iz-matovogo-stekla/) | от 20 000 ₽ за м² |
+| [Из крашеного стекла](https://azimut-glass.ru/catalog/steklyannye-fartuki/iz-krashennogo-stekla/) | от 20 000 ₽ за м² |
+| [С фотопечатью](https://azimut-glass.ru/catalog/steklyannye-fartuki/s-fotopechatyu/) | от 25 000 ₽ за м² |
+| [Из состаренного зеркала](https://azimut-glass.ru/catalog/steklyannye-fartuki/iz-sostarennogo-stekla/) | от 25 000 ₽ за м² |
 
 ### Ограждения лестниц
 
 | Крепление | Цена |
 | --- | --- |
-| [В профиле](https://azimut-glass.ru/catalog/steklyannye-lestnitsy-i-ograzhdeniya/lestnitsy-v-profile/) | от 29 000 ₽ за м² |
-| [На деревянных стойках](https://azimut-glass.ru/catalog/steklyannye-lestnitsy-i-ograzhdeniya/na-derevyannykh-stoykakh/) | от 32 000 ₽ за м² |
-| [На металлических стойках](https://azimut-glass.ru/catalog/steklyannye-lestnitsy-i-ograzhdeniya/na-metallicheskikh-stoykakh/) | от 36 000 ₽ за м² |
-| [На точечных креплениях](https://azimut-glass.ru/catalog/steklyannye-lestnitsy-i-ograzhdeniya/na-tochechnykh-krepleniyakh/) | от 39 000 ₽ за м² |
-| [Винтовая лестница](https://azimut-glass.ru/catalog/steklyannye-lestnitsy-i-ograzhdeniya/vintovaya/) | от 45 000 ₽ за м² |
+| [В профиле](https://azimut-glass.ru/catalog/steklyannye-lestnitsy-i-ograzhdeniya/lestnitsy-v-profile/) | от 29 000 ₽ за м² |
+| [На деревянных стойках](https://azimut-glass.ru/catalog/steklyannye-lestnitsy-i-ograzhdeniya/na-derevyannykh-stoykakh/) | от 32 000 ₽ за м² |
+| [На металлических стойках](https://azimut-glass.ru/catalog/steklyannye-lestnitsy-i-ograzhdeniya/na-metallicheskikh-stoykakh/) | от 36 000 ₽ за м² |
+| [На точечных креплениях](https://azimut-glass.ru/catalog/steklyannye-lestnitsy-i-ograzhdeniya/na-tochechnykh-krepleniyakh/) | от 39 000 ₽ за м² |
+| [Винтовая лестница](https://azimut-glass.ru/catalog/steklyannye-lestnitsy-i-ograzhdeniya/vintovaya/) | от 45 000 ₽ за м² |
 
 ### Зеркала и панно
 
 | Изделие | Цена |
 | --- | --- |
-| [Зеркала в интерьер](https://azimut-glass.ru/catalog/zerkala-na-zakaz/v-interere/) | от 13 000 ₽ за м² |
-| [Осветлённые зеркала оптивайт](https://azimut-glass.ru/catalog/zerkala-na-zakaz/optivayt/) | от 18 000 ₽ за м² |
-| [Зеркала для салонов красоты](https://azimut-glass.ru/catalog/zerkala-na-zakaz/dlya-salonov-krasoty/) | от 20 000 ₽ за м² |
-| [Передвижные зеркала](https://azimut-glass.ru/catalog/zerkala-na-zakaz/peredvizhnye/) | от 23 700 ₽ за м² |
-| [Прямоугольное с внутренней подсветкой](https://azimut-glass.ru/catalog/zerkala-s-podsvetkoy/pryamougolnoe-s-vnutrenney-podsvetkoy/) | от 19 000 ₽ за м² |
-| [Круглое с внешней подсветкой](https://azimut-glass.ru/catalog/zerkala-s-podsvetkoy/krugloe-s-vneshney-podsvetkoy/) | от 17 500 ₽ за м² |
-| [Круглое с внутренней подсветкой](https://azimut-glass.ru/catalog/zerkala-s-podsvetkoy/krugloe-s-vnutrenney-podsvetkoy/) | от 19 500 ₽ за м² |
-| [Панно с гравировкой](https://azimut-glass.ru/catalog/zerkalnye-panno/s-gravirovkoy/) | от 14 000 ₽ за м² |
-| [Панно с еврокромкой](https://azimut-glass.ru/catalog/zerkalnye-panno/s-evrokromkoy/) | от 18 000 ₽ за м² |
-| [Панно с фацетом «ромб»](https://azimut-glass.ru/catalog/zerkalnye-panno/s-fatsetom-romb/) | от 22 000 ₽ за м² |
-| [Панно из состаренных зеркал](https://azimut-glass.ru/catalog/zerkalnye-panno/iz-sostarennykh-zerkal/) | от 40 000 ₽ за м² |
-| [Зеркальный потолок](https://azimut-glass.ru/catalog/zerkalnye-panno/potolok/) | от 35 000 ₽ за м² |
+| [Зеркала в интерьер](https://azimut-glass.ru/catalog/zerkala-na-zakaz/v-interere/) | от 13 000 ₽ за м² |
+| [Осветлённые зеркала оптивайт](https://azimut-glass.ru/catalog/zerkala-na-zakaz/optivayt/) | от 18 000 ₽ за м² |
+| [Зеркала для салонов красоты](https://azimut-glass.ru/catalog/zerkala-na-zakaz/dlya-salonov-krasoty/) | от 20 000 ₽ за м² |
+| [Передвижные зеркала](https://azimut-glass.ru/catalog/zerkala-na-zakaz/peredvizhnye/) | от 23 700 ₽ за м² |
+| [Прямоугольное с внутренней подсветкой](https://azimut-glass.ru/catalog/zerkala-s-podsvetkoy/pryamougolnoe-s-vnutrenney-podsvetkoy/) | от 19 000 ₽ за м² |
+| [Круглое с внешней подсветкой](https://azimut-glass.ru/catalog/zerkala-s-podsvetkoy/krugloe-s-vneshney-podsvetkoy/) | от 17 500 ₽ за м² |
+| [Круглое с внутренней подсветкой](https://azimut-glass.ru/catalog/zerkala-s-podsvetkoy/krugloe-s-vnutrenney-podsvetkoy/) | от 19 500 ₽ за м² |
+| [Панно с гравировкой](https://azimut-glass.ru/catalog/zerkalnye-panno/s-gravirovkoy/) | от 14 000 ₽ за м² |
+| [Панно с еврокромкой](https://azimut-glass.ru/catalog/zerkalnye-panno/s-evrokromkoy/) | от 18 000 ₽ за м² |
+| [Панно с фацетом «ромб»](https://azimut-glass.ru/catalog/zerkalnye-panno/s-fatsetom-romb/) | от 22 000 ₽ за м² |
+| [Панно из состаренных зеркал](https://azimut-glass.ru/catalog/zerkalnye-panno/iz-sostarennykh-zerkal/) | от 40 000 ₽ за м² |
+| [Зеркальный потолок](https://azimut-glass.ru/catalog/zerkalnye-panno/potolok/) | от 35 000 ₽ за м² |
 
 ## Каталог по помещениям и задачам
 
